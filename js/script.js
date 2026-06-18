@@ -63,8 +63,8 @@ function calcularPromedio()
     resultado.innerHTML = 
     `
     
-    <div class="card border-succes">
-            <div class="card header bg-success text-white">
+    <div class="card border-${color}">
+            <div class="card header bg-${color} text-white">
                 Resultado
             </div>
             <div class="card-body">
